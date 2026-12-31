@@ -1,2 +1,6 @@
 print("Hello, GitHub!")
-print("This is my first project.")
+
+name = "Python Beginner"
+
+print("Welcome,", name)
+print("I am learning GitHub!")
